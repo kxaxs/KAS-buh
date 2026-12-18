@@ -294,7 +294,7 @@ export function DashboardScreen() {
                 </div>
 
                 {showDaySummary && (
-                  <div className="mt-3 ml-auto w-1/2 rounded-2xl border border-white/5 bg-[#1E222A] px-3 py-3">
+                  <div className="mt-3 mr-auto w-1/2 rounded-2xl border border-white/5 bg-[#1E222A] px-3 py-3">
                     <div className="flex flex-col gap-2">
                       {daySummaryRows.map((row) => (
                         <div key={row.label} className="flex items-center justify-between gap-2">

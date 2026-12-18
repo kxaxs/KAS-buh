@@ -344,6 +344,11 @@ export function StatsScreen() {
                   minFontSize={14}
                   className="font-mono leading-none font-black text-[#6B5BAE] tracking-tight mt-1 w-full text-center"
                 />
+                {Number(periodStats.turnover || 0) > 0 && (
+                  <div className="mt-1 text-center font-mono text-[11px] font-black uppercase tracking-wider text-[#6B5BAE]/80">
+                    {formatNumber(Number(((Number(periodStats.accrual || 0) / Number(periodStats.turnover)) * 100).toFixed(1)))}%
+                  </div>
+                )}
               </div>
             </button>
 
